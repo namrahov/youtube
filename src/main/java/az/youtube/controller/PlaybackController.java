@@ -26,6 +26,8 @@ public class PlaybackController {
         this.metrics = metrics;
     }
 
+
+
     @PostMapping("/api/playback/reports")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void report(@Valid @RequestBody PlaybackReport report) {
